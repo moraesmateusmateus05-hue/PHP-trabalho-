@@ -1,0 +1,21 @@
+PROJETO POWER GYM - CORRIGIDO
+
+Login padrão:
+Usuário: admin
+Senha: 123
+
+O que foi corrigido:
+1. O arquivo conexao.php agora cria automaticamente o banco power_gym se ele não existir.
+2. Cria automaticamente as tabelas usuarios e alunos.
+3. Cria automaticamente o usuário admin / 123 para login.
+4. Corrigido o erro: SQLSTATE[HY000] [1049] Unknown database 'power_gym'.
+5. Corrigida a tela de lista de alunos para não quebrar quando não houver alunos cadastrados.
+6. Adicionada proteção com htmlspecialchars na lista para evitar erro/exibição insegura.
+7. Organizado o CSS para a tabela de alunos.
+
+Como usar:
+1. Coloque a pasta AcademiaPHP dentro da pasta htdocs do XAMPP.
+2. Ligue o Apache e o MySQL no XAMPP.
+3. Acesse no navegador: http://localhost/AcademiaPHP/
+4. Entre com admin e senha 123.
+5. Cadastre alunos e veja em Lista de Alunos.
